@@ -1,6 +1,6 @@
 # Orbis Releases
 
-[Latest Release](https://github.com/Hi-Orbis/orbis-releases/releases/latest) · [Orbis 官网](https://hi.4-ox.com/) · [账号与兑换中心](https://hi.4-ox.com/account/) · [开放连接器 SDK 与开发教程](https://hi-orbis.github.io/orbis-connector-starter/)
+[Latest Release](https://github.com/Hi-Orbis/orbis-releases/releases/latest) · [Orbis 官网](https://orbis.4-ox.com/) · [账号与兑换中心](https://orbis.4-ox.com/account/) · [开放连接器 SDK 与开发教程](https://hi-orbis.github.io/orbis-connector-starter/)
 
 本仓库仅用于分发 Orbis 官方预编译客户端安装包（Android 与 iOS），不包含源代码，亦不适用任何开源许可（详见 [LICENSE](LICENSE)）。
 
@@ -45,7 +45,7 @@ Get-FileHash .\<安装包文件名> -Algorithm SHA256
 
 ## 政策与联系
 
-- [使用条款与版权投诉](https://hi.4-ox.com/terms/) · [隐私政策](https://hi.4-ox.com/privacy/) · [删除账户](https://hi.4-ox.com/delete-account/)
+- [使用条款与版权投诉](https://orbis.4-ox.com/terms/) · [隐私政策](https://orbis.4-ox.com/privacy/) · [删除账户](https://orbis.4-ox.com/delete-account/)
 - 支持与反馈：[hi.orbisapp@gmail.com](mailto:hi.orbisapp@gmail.com)
 - 版权、安全与法务通知：[hi.orbisapp+legal@gmail.com](mailto:hi.orbisapp+legal@gmail.com)
 
